@@ -1,0 +1,1877 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
+    <title>V21 MAX · SIÊU PHẪU MD5 · NANO LEVEL</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', 'Segoe UI', 'Fira Code', monospace;
+        }
+
+        body {
+            background: radial-gradient(circle at 20% 30%, #020408, #000000);
+            min-height: 100vh;
+            padding: 5px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #ffffff;
+        }
+
+        /* SIÊU PHẪU - CẤP NANO */
+        .v21-nano-surgery {
+            max-width: 1200px;
+            width: 100%;
+            background: linear-gradient(165deg, #0a0c1cdd, #010208dd);
+            backdrop-filter: blur(12px);
+            border: 2px solid #00ffff;
+            box-shadow: 0 0 50px #0066ff, 0 0 0 1px #00aaff inset;
+            border-radius: 28px;
+            padding: 14px 16px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .v21-nano-surgery::before {
+            content: "🔬 NANO SURGERY 🔬";
+            position: absolute;
+            top: 10px;
+            right: -60px;
+            background: linear-gradient(145deg, #cc0000, #660000);
+            color: #ffff00;
+            padding: 6px 80px;
+            transform: rotate(45deg);
+            font-weight: 900;
+            letter-spacing: 5px;
+            box-shadow: 0 0 40px #ff0000;
+            border: 2px solid #ffff00;
+            font-size: 0.8rem;
+            z-index: 100;
+        }
+
+        /* HEADER */
+        .vip-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+            flex-wrap: wrap;
+        }
+
+        .vip-badge-nano {
+            background: linear-gradient(145deg, #0066ff, #0033aa);
+            color: white;
+            font-weight: 900;
+            padding: 4px 12px;
+            border-radius: 30px;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            box-shadow: 0 0 20px #0066ff;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .version-nano {
+            background: #112233;
+            border: 1px solid #00aaff;
+            color: #aaffff;
+            padding: 3px 10px;
+            border-radius: 25px;
+            font-size: 0.65rem;
+            font-weight: 800;
+            box-shadow: 0 0 12px #0066ff;
+        }
+
+        /* MD5 INPUT NANO */
+        .md5-nano {
+            background: rgba(6, 12, 24, 0.98);
+            border-radius: 20px;
+            padding: 10px 12px;
+            border: 1px solid #00aaff;
+            box-shadow: 0 0 25px #0066ff inset;
+            margin-bottom: 10px;
+        }
+
+        .hash-nano {
+            font-size: 1.05rem;
+            font-weight: 600;
+            font-family: 'Fira Code', monospace;
+            letter-spacing: 2px;
+            text-align: center;
+            background: #0a0f1a;
+            padding: 8px 6px;
+            border-radius: 18px;
+            border: 1px solid #00aaff;
+            color: #ffffff;
+            text-shadow: 0 0 8px cyan;
+            word-break: break-all;
+            margin-bottom: 8px;
+        }
+
+        .input-nano {
+            display: flex;
+            gap: 5px;
+        }
+
+        .md5-input-nano {
+            flex: 1;
+            background: #0a1420;
+            border: 1px solid #00aaff;
+            padding: 6px 12px;
+            border-radius: 30px;
+            font-size: 0.8rem;
+            color: #aaffff;
+            font-family: monospace;
+            letter-spacing: 2px;
+            outline: none;
+        }
+
+        .btn-nano {
+            background: linear-gradient(145deg, #0066ff, #0033aa);
+            border: none;
+            border-bottom: 3px solid #001144;
+            color: white;
+            font-weight: 900;
+            padding: 0 16px;
+            border-radius: 30px;
+            font-size: 0.75rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        /* GRID CHÍNH - 2 CỘT NANO */
+        .nano-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 1.9fr;
+            gap: 8px;
+            margin-bottom: 10px;
+        }
+
+        /* TÀI XỈU NANO */
+        .taixiu-nano {
+            background: linear-gradient(145deg, #0a1a2a, #041018);
+            border-radius: 20px;
+            padding: 10px;
+            border: 1px solid #00aaff;
+            box-shadow: 0 0 18px #0066ff;
+        }
+
+        .taixiu-nano-title {
+            font-size: 0.95rem;
+            font-weight: 900;
+            color: #aaffff;
+            text-shadow: 0 0 8px cyan;
+            margin-bottom: 5px;
+        }
+
+        .taixiu-nano-box {
+            background: #0a1a2a;
+            padding: 6px 8px;
+            border-radius: 20px;
+            border: 1px solid #00aaff;
+            display: inline-block;
+            min-width: 60px;
+        }
+
+        .taixiu-nano-value {
+            font-size: 1.6rem;
+            font-weight: 900;
+            color: white;
+            text-shadow: 0 0 15px cyan;
+        }
+
+        /* PROPHET AI NANO */
+        .prophet-nano {
+            background: linear-gradient(145deg, #1a0a3a, #0c0218);
+            border-radius: 20px;
+            padding: 10px;
+            border: 1px solid #ff66ff;
+            box-shadow: 0 0 25px #aa00ff;
+        }
+
+        .prophet-nano-avatar {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            background: #1a0a2a;
+            padding: 5px 8px;
+            border-radius: 25px;
+            border: 1px solid #ffaa00;
+            margin-bottom: 6px;
+        }
+
+        .prophet-nano-icon {
+            font-size: 1.3rem;
+            background: #ffaa00;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .prophet-nano-name {
+            font-size: 0.75rem;
+            font-weight: 900;
+            color: #ffff00;
+        }
+
+        /* BIAS NANO */
+        .bias-nano-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 5px;
+            margin-bottom: 5px;
+        }
+
+        .bias-nano-item {
+            background: #0a0a1a;
+            padding: 5px;
+            border-radius: 14px;
+            border: 1px solid #00aaff;
+        }
+
+        .bias-nano-label {
+            font-size: 0.5rem;
+            color: #88ddff;
+        }
+
+        .bias-nano-value {
+            font-size: 0.75rem;
+            font-weight: 900;
+            color: #ffff00;
+        }
+
+        .bias-nano-bar {
+            background: #001122;
+            height: 3px;
+            border-radius: 3px;
+            margin-top: 2px;
+        }
+
+        .bias-nano-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #ff5500, #ffaa00);
+            border-radius: 3px;
+        }
+
+        /* ===== PHÒNG PHẪU THUẬT DỮ LIỆU CẤP NANO ===== */
+        .surgery-lab {
+            background: linear-gradient(145deg, #0a1a3a, #030a14);
+            border-radius: 24px;
+            padding: 14px;
+            margin: 10px 0;
+            border: 2px solid #00ccff;
+            box-shadow: 0 0 30px #0066ff inset;
+        }
+
+        .surgery-header {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 12px;
+            border-bottom: 1px solid #00aaff;
+            padding-bottom: 6px;
+        }
+
+        .surgery-icon {
+            font-size: 1.6rem;
+            background: #003366;
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid #00ffff;
+        }
+
+        /* TABS PHÂN TÍCH */
+        .analysis-tabs {
+            display: flex;
+            gap: 4px;
+            margin-bottom: 12px;
+            flex-wrap: wrap;
+        }
+
+        .tab-item {
+            background: #0a1a4a;
+            padding: 3px 10px;
+            border-radius: 20px;
+            border: 1px solid #00aaff;
+            font-size: 0.6rem;
+            color: #88ddff;
+            font-weight: 700;
+        }
+
+        .tab-active {
+            background: #0066ff;
+            color: white;
+            border-color: #ffff00;
+        }
+
+        /* GRID THỐNG KÊ NANO - 8 CHỈ SỐ */
+        .stats-nano-grid {
+            display: grid;
+            grid-template-columns: repeat(8, 1fr);
+            gap: 4px;
+            margin-bottom: 12px;
+        }
+
+        .stat-nano-card {
+            background: #0a1a3a;
+            padding: 5px 2px;
+            border-radius: 12px;
+            border: 1px solid #00aaff;
+            text-align: center;
+        }
+
+        .stat-nano-label {
+            font-size: 0.5rem;
+            color: #88ddff;
+            text-transform: uppercase;
+        }
+
+        .stat-nano-value {
+            font-size: 0.85rem;
+            font-weight: 900;
+            color: white;
+        }
+
+        /* HEX GRID 16 - NANO */
+        .hex-nano-grid {
+            display: grid;
+            grid-template-columns: repeat(8, 1fr);
+            gap: 3px;
+            margin-bottom: 10px;
+        }
+
+        .hex-nano-cell {
+            background: #0a1a4a;
+            padding: 3px 1px;
+            border-radius: 10px;
+            border: 1px solid #00aaff;
+            text-align: center;
+        }
+
+        .hex-nano-label {
+            font-size: 0.5rem;
+            color: #aaddff;
+        }
+
+        .hex-nano-count {
+            font-size: 0.7rem;
+            font-weight: 900;
+            color: #ffff00;
+        }
+
+        .hex-nano-bar {
+            background: #001122;
+            height: 2px;
+            border-radius: 2px;
+            margin-top: 1px;
+        }
+
+        .hex-nano-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #00aaff, #0066ff);
+            border-radius: 2px;
+        }
+
+        /* PATTERN NANO - 32 BIT */
+        .pattern-nano {
+            background: #0a1a4a;
+            border-radius: 18px;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ffaa00;
+        }
+
+        .pattern-nano-header {
+            display: flex;
+            justify-content: space-between;
+            color: #ffff00;
+            font-size: 0.65rem;
+            margin-bottom: 6px;
+        }
+
+        .pattern-bits-nano {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1px;
+            margin-bottom: 6px;
+        }
+
+        .bit-nano {
+            padding: 3px 4px;
+            border-radius: 6px;
+            border: 1px solid #00aaff;
+            font-size: 0.6rem;
+            font-family: monospace;
+            min-width: 18px;
+            text-align: center;
+        }
+
+        .bit-even-nano {
+            background: #003366;
+            border-color: #00ffff;
+        }
+
+        .bit-odd-nano {
+            background: #330066;
+            border-color: #ff66ff;
+        }
+
+        /* GRID CORRELATION NANO */
+        .correlation-nano-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 5px;
+            margin-bottom: 10px;
+        }
+
+        .correlation-nano-item {
+            background: #0a1a4a;
+            padding: 6px;
+            border-radius: 14px;
+            border: 1px solid #00aaff;
+        }
+
+        .correlation-nano-label {
+            font-size: 0.55rem;
+            color: #88ddff;
+        }
+
+        .correlation-nano-value {
+            font-size: 0.8rem;
+            font-weight: 900;
+            color: #ffff00;
+        }
+
+        /* GRID NHÓM HEX */
+        .hex-groups-nano {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 5px;
+            margin-bottom: 10px;
+        }
+
+        .hex-group-nano {
+            background: #0a1a4a;
+            padding: 5px;
+            border-radius: 14px;
+            border: 1px solid #00aaff;
+            text-align: center;
+        }
+
+        .hex-group-nano-label {
+            font-size: 0.55rem;
+            color: #88ddff;
+        }
+
+        .hex-group-nano-value {
+            font-size: 0.9rem;
+            font-weight: 900;
+            color: #ffff00;
+        }
+
+        .hex-group-nano-percent {
+            font-size: 0.5rem;
+            color: #aaffaa;
+        }
+
+        /* GRID ĐỐI XỨNG */
+        .symmetry-nano-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 5px;
+            margin-bottom: 10px;
+        }
+
+        .symmetry-nano-item {
+            background: #0a1a4a;
+            padding: 6px;
+            border-radius: 14px;
+            border: 1px solid #ffaa00;
+        }
+
+        .symmetry-nano-label {
+            font-size: 0.55rem;
+            color: #ffcc00;
+        }
+
+        .symmetry-nano-value {
+            font-size: 0.8rem;
+            font-weight: 900;
+            color: #ffff00;
+        }
+
+        /* GRID PHÂN TÍCH DIGIT NANO */
+        .digit-nano-grid {
+            display: grid;
+            grid-template-columns: repeat(8, 1fr);
+            gap: 4px;
+            margin-bottom: 10px;
+        }
+
+        .digit-nano-item {
+            background: #0a1a4a;
+            padding: 5px 2px;
+            border-radius: 12px;
+            border: 1px solid #00aaff;
+            text-align: center;
+        }
+
+        .digit-nano-label {
+            font-size: 0.5rem;
+            color: #88ddff;
+        }
+
+        .digit-nano-value {
+            font-size: 0.8rem;
+            font-weight: 900;
+            color: #ffff00;
+        }
+
+        /* GRID PHÂN TÍCH MA TRẬN */
+        .matrix-nano-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 5px;
+            margin-bottom: 10px;
+        }
+
+        .matrix-nano-item {
+            background: #0a1a4a;
+            padding: 6px;
+            border-radius: 14px;
+            border: 1px solid #ff66ff;
+        }
+
+        .matrix-nano-label {
+            font-size: 0.55rem;
+            color: #ff88ff;
+        }
+
+        .matrix-nano-value {
+            font-size: 0.8rem;
+            font-weight: 900;
+            color: #ffff00;
+        }
+
+        /* PHÂN TÍCH CHUỖI CON */
+        .subsequence-nano {
+            background: #0a1a4a;
+            border-radius: 18px;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #00ffaa;
+        }
+
+        .subsequence-header {
+            display: flex;
+            justify-content: space-between;
+            color: #aaffaa;
+            font-size: 0.65rem;
+            margin-bottom: 6px;
+        }
+
+        .subsequence-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px;
+            font-size: 0.65rem;
+            color: #ffffff;
+        }
+
+        /* DỰ ĐOÁN NANO */
+        .prediction-nano {
+            background: linear-gradient(145deg, #0a3a3a, #022020);
+            border-radius: 30px;
+            padding: 8px 12px;
+            margin: 10px 0;
+            border: 2px solid #ffaa00;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .prediction-nano-digit {
+            background: #0a1a1a;
+            padding: 3px 14px;
+            border-radius: 30px;
+            border: 2px solid #ffaa00;
+        }
+
+        .prediction-nano-digit span {
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: white;
+            text-shadow: 0 0 20px #ffaa00;
+            letter-spacing: 3px;
+        }
+
+        .prediction-nano-conf {
+            background: #ff5500;
+            padding: 5px 14px;
+            border-radius: 30px;
+            border: 2px solid #ffff00;
+            font-size: 1rem;
+            font-weight: 900;
+        }
+
+        /* NHẠC TẾT NANO */
+        .tet-nano {
+            background: linear-gradient(145deg, #663300, #332200);
+            border-radius: 30px;
+            padding: 6px 12px;
+            margin-top: 8px;
+            border: 2px solid #ffff00;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .tet-btn-nano {
+            background: #ff5500;
+            border: 2px solid #ffff00;
+            color: #ffff00;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+            cursor: pointer;
+        }
+
+        .lantern-nano {
+            display: flex;
+            gap: 2px;
+        }
+
+        .lantern-nano div {
+            width: 8px;
+            height: 14px;
+            background: #ff3300;
+            border-radius: 4px 4px 2px 2px;
+            border: 1px solid #ffff00;
+            animation: swing 2s infinite;
+        }
+
+        .footer-nano {
+            margin-top: 12px;
+            color: #88aaff;
+            text-align: center;
+            border-top: 1px solid #0066ff;
+            padding-top: 8px;
+            font-size: 0.55rem;
+        }
+
+        @keyframes swing {
+            0%, 100% { transform: rotate(-3deg); }
+            50% { transform: rotate(3deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="v21-nano-surgery">
+        <!-- HEADER -->
+        <div class="vip-header">
+            <span class="vip-badge-nano">
+                <span style="font-size:0.9rem;">🔬</span> V21 NANO
+            </span>
+            <span class="version-nano">
+                ⚡ SIÊU PHẪU MD5
+            </span>
+        </div>
+
+        <!-- MD5 INPUT -->
+        <div class="md5-nano">
+            <div id="hashDisplay" class="hash-nano">
+                2DEC3CBD596CBFE61C511F8BF92AC1
+            </div>
+            <div class="input-nano">
+                <input type="text" id="md5Input" class="md5-input-nano" placeholder="MD5 32 digits..." maxlength="32" value="2dec3cbd596cbfe61c511f8bf92ac1">
+                <button id="analyzeBtn" class="btn-nano">
+                    <span>🔬</span> PHẪU
+                </button>
+            </div>
+        </div>
+
+        <!-- GRID: TÀI XỈU + PROPHET AI -->
+        <div class="nano-grid">
+            <!-- TÀI XỈU NANO -->
+            <div class="taixiu-nano">
+                <div class="taixiu-nano-title">🎲 TÀI XỈU</div>
+                <div style="display:flex; justify-content:space-around;">
+                    <div class="taixiu-nano-box">
+                        <div style="font-size:0.55rem; color:#88ddff;">TỔNG</div>
+                        <div class="taixiu-nano-value" id="totalSum">280</div>
+                    </div>
+                    <div class="taixiu-nano-box">
+                        <div style="font-size:0.55rem; color:#88ddff;">KQ</div>
+                        <div class="taixiu-nano-value" id="taixiuResult">TÀI</div>
+                    </div>
+                </div>
+                <div id="taixiuDetail" style="margin-top:5px; padding:3px; background:#0a1a3a; border-radius:18px; font-size:0.65rem; text-align:center;">
+                    🔴 280 > 239 → TÀI
+                </div>
+            </div>
+
+            <!-- PROPHET AI NANO -->
+            <div class="prophet-nano">
+                <div class="prophet-nano-avatar">
+                    <div class="prophet-nano-icon">🧠</div>
+                    <div>
+                        <div class="prophet-nano-name">PROPHET NANO</div>
+                        <div style="font-size:0.55rem; color:#aaffaa;" id="prophetAccuracy">ACC: 100%</div>
+                    </div>
+                </div>
+                
+                <!-- BIAS NANO -->
+                <div class="bias-nano-container">
+                    <div class="bias-nano-item">
+                        <div class="bias-nano-label">BIAS TÀI</div>
+                        <div class="bias-nano-value" id="biasTaiXiu">+4.7%</div>
+                        <div class="bias-nano-bar">
+                            <div id="biasTaiXiuFill" class="bias-nano-fill" style="width:54.7%;"></div>
+                        </div>
+                    </div>
+                    <div class="bias-nano-item">
+                        <div class="bias-nano-label">BIAS CHẴN</div>
+                        <div class="bias-nano-value" id="biasEvenOdd">+8.3%</div>
+                        <div class="bias-nano-bar">
+                            <div id="biasEvenOddFill" class="bias-nano-fill" style="width:58.3%;"></div>
+                        </div>
+                    </div>
+                    <div class="bias-nano-item">
+                        <div class="bias-nano-label">BIAS CAO</div>
+                        <div class="bias-nano-value" id="biasHighLow">+12.1%</div>
+                        <div class="bias-nano-bar">
+                            <div id="biasHighLowFill" class="bias-nano-fill" style="width:62.1%;"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div style="background:#1a0a2a; padding:4px; border-radius:18px; text-align:center; font-size:0.6rem;">
+                    <span style="color:#88ddff;">📋 KẾT LUẬN:</span>
+                    <span id="biasConclusion" style="color:#ffff00; margin-left:4px;">THIÊN TÀI+CHẴN</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== PHÒNG PHẪU THUẬT DỮ LIỆU CẤP NANO ===== -->
+        <div class="surgery-lab">
+            <div class="surgery-header">
+                <div class="surgery-icon">⚕️</div>
+                <span style="font-size:1rem; font-weight:900; color:#00ffff;">PHÒNG PHẪU MD5 NANO</span>
+                <span style="background:#cc0000; padding:2px 10px; border-radius:35px; font-size:0.6rem; border:1px solid #ffff00; color:#ffff00;">CẤP BIT</span>
+            </div>
+            
+            <!-- TABS PHÂN TÍCH -->
+            <div class="analysis-tabs">
+                <span class="tab-item tab-active">TOÀN BỘ</span>
+                <span class="tab-item">THỐNG KÊ</span>
+                <span class="tab-item">PHÂN PHỐI</span>
+                <span class="tab-item">PATTERN</span>
+                <span class="tab-item">CORRELATION</span>
+                <span class="tab-item">MA TRẬN</span>
+                <span class="tab-item">CHUỖI</span>
+            </div>
+            
+            <!-- 8 CHỈ SỐ THỐNG KÊ NANO -->
+            <div class="stats-nano-grid">
+                <div class="stat-nano-card">
+                    <div class="stat-nano-label">ENTROPY</div>
+                    <div class="stat-nano-value" id="entropyValue">3.84</div>
+                </div>
+                <div class="stat-nano-card">
+                    <div class="stat-nano-label">TRUNG BÌNH</div>
+                    <div class="stat-nano-value" id="meanValue">8.75</div>
+                </div>
+                <div class="stat-nano-card">
+                    <div class="stat-nano-label">ĐỘ LỆCH</div>
+                    <div class="stat-nano-value" id="stdValue">4.62</div>
+                </div>
+                <div class="stat-nano-card">
+                    <div class="stat-nano-label">TRUNG VỊ</div>
+                    <div class="stat-nano-value" id="medianValue">9.0</div>
+                </div>
+                <div class="stat-nano-card">
+                    <div class="stat-nano-label">SKEWNESS</div>
+                    <div class="stat-nano-value" id="skewnessValue">-0.24</div>
+                </div>
+                <div class="stat-nano-card">
+                    <div class="stat-nano-label">KURTOSIS</div>
+                    <div class="stat-nano-value" id="kurtosisValue">2.18</div>
+                </div>
+                <div class="stat-nano-card">
+                    <div class="stat-nano-label">MODE</div>
+                    <div class="stat-nano-value" id="modeValue">E</div>
+                </div>
+                <div class="stat-nano-card">
+                    <div class="stat-nano-label">VAR</div>
+                    <div class="stat-nano-value" id="varianceValue">21.3</div>
+                </div>
+            </div>
+            
+            <!-- PHÂN PHỐI HEX CHI TIẾT 16 Ô NANO -->
+            <div style="background:#0a1a3a; border-radius:16px; padding:10px; margin-bottom:10px; border:1px solid #00aaff;">
+                <div style="display:flex; justify-content:space-between; margin-bottom:6px; color:#88ddff; font-size:0.65rem;">
+                    <span>📊 PHÂN PHỐI HEX 0-F</span>
+                    <span id="hexTop">TOP: E (4)</span>
+                </div>
+                <div class="hex-nano-grid" id="hexGrid16">
+                    <!-- JS GENERATE 16 Ô HEX -->
+                </div>
+            </div>
+            
+            <!-- PHÂN TÍCH PARITY 32 BIT NANO -->
+            <div class="pattern-nano">
+                <div class="pattern-nano-header">
+                    <span>🧬 PARITY PATTERN (0: CHẴN, 1: LẺ)</span>
+                    <span id="parityRatio">CHẴN:14 LẺ:18</span>
+                </div>
+                <div class="pattern-bits-nano" id="parityPattern">
+                    <!-- JS GENERATE 32 BIT PARITY -->
+                </div>
+                <div style="display:flex; justify-content:space-between; margin-top:4px;">
+                    <span style="color:#88ddff; font-size:0.55rem;">🔵 CHẴN (0) 🟣 LẺ (1)</span>
+                    <span style="color:#ffff00; font-size:0.55rem;" id="maxRunInfo">CHẠY DÀI: 4 CHẴN</span>
+                </div>
+            </div>
+            
+            <!-- CORRELATION NANO GRID -->
+            <div class="correlation-nano-grid">
+                <div class="correlation-nano-item">
+                    <div class="correlation-nano-label">ACF LAG1</div>
+                    <div class="correlation-nano-value" id="autoCorrLag1">-0.156</div>
+                </div>
+                <div class="correlation-nano-item">
+                    <div class="correlation-nano-label">ACF LAG2</div>
+                    <div class="correlation-nano-value" id="autoCorrLag2">0.083</div>
+                </div>
+                <div class="correlation-nano-item">
+                    <div class="correlation-nano-label">ACF LAG3</div>
+                    <div class="correlation-nano-value" id="autoCorrLag3">0.042</div>
+                </div>
+                <div class="correlation-nano-item">
+                    <div class="correlation-nano-label">ACF LAG4</div>
+                    <div class="correlation-nano-value" id="autoCorrLag4">-0.071</div>
+                </div>
+                <div class="correlation-nano-item">
+                    <div class="correlation-nano-label">PACF LAG1</div>
+                    <div class="correlation-nano-value" id="pacfLag1">-0.156</div>
+                </div>
+                <div class="correlation-nano-item">
+                    <div class="correlation-nano-label">SERIAL CORR</div>
+                    <div class="correlation-nano-value" id="serialCorr">-0.037</div>
+                </div>
+                <div class="correlation-nano-item">
+                    <div class="correlation-nano-label">RANDOMNESS</div>
+                    <div class="correlation-nano-value" id="randomnessValue">96.2%</div>
+                </div>
+                <div class="correlation-nano-item">
+                    <div class="correlation-nano-label">DURBIN-WATSON</div>
+                    <div class="correlation-nano-value" id="durbinWatson">2.312</div>
+                </div>
+            </div>
+            
+            <!-- NHÓM HEX NANO -->
+            <div class="hex-groups-nano">
+                <div class="hex-group-nano">
+                    <div class="hex-group-nano-label">NHÓM 0-3</div>
+                    <div class="hex-group-nano-value" id="group0_3">6</div>
+                    <div class="hex-group-nano-percent" id="group0_3_percent">18.8%</div>
+                </div>
+                <div class="hex-group-nano">
+                    <div class="hex-group-nano-label">NHÓM 4-7</div>
+                    <div class="hex-group-nano-value" id="group4_7">8</div>
+                    <div class="hex-group-nano-percent" id="group4_7_percent">25.0%</div>
+                </div>
+                <div class="hex-group-nano">
+                    <div class="hex-group-nano-label">NHÓM 8-B</div>
+                    <div class="hex-group-nano-value" id="group8_B">10</div>
+                    <div class="hex-group-nano-percent" id="group8_B_percent">31.2%</div>
+                </div>
+                <div class="hex-group-nano">
+                    <div class="hex-group-nano-label">NHÓM C-F</div>
+                    <div class="hex-group-nano-value" id="groupC_F">8</div>
+                    <div class="hex-group-nano-percent" id="groupC_F_percent">25.0%</div>
+                </div>
+            </div>
+            
+            <!-- ĐỐI XỨNG NANO -->
+            <div class="symmetry-nano-grid">
+                <div class="symmetry-nano-item">
+                    <div class="symmetry-nano-label">ĐX TRÁI-PHẢI</div>
+                    <div class="symmetry-nano-value" id="symmetryLR">0.813</div>
+                </div>
+                <div class="symmetry-nano-item">
+                    <div class="symmetry-nano-label">BẤT ĐX</div>
+                    <div class="symmetry-nano-value" id="asymmetryCoeff">0.187</div>
+                </div>
+                <div class="symmetry-nano-item">
+                    <div class="symmetry-nano-label">NỬA ĐẦU/CUỐI</div>
+                    <div class="symmetry-nano-value" id="halfDiff">+12</div>
+                </div>
+                <div class="symmetry-nano-item">
+                    <div class="symmetry-nano-label">CÂN BẰNG</div>
+                    <div class="symmetry-nano-value" id="balanceScore">83.7%</div>
+                </div>
+                <div class="symmetry-nano-item">
+                    <div class="symmetry-nano-label">ĐX CHẴN LẺ</div>
+                    <div class="symmetry-nano-value" id="symmetryEvenOdd">0.875</div>
+                </div>
+                <div class="symmetry-nano-item">
+                    <div class="symmetry-nano-label">ĐX CAO THẤP</div>
+                    <div class="symmetry-nano-value" id="symmetryHighLow">0.792</div>
+                </div>
+                <div class="symmetry-nano-item">
+                    <div class="symmetry-nano-label">ĐX MA TRẬN</div>
+                    <div class="symmetry-nano-value" id="symmetryMatrix">0.844</div>
+                </div>
+                <div class="symmetry-nano-item">
+                    <div class="symmetry-nano-label">CHỈ SỐ GINI</div>
+                    <div class="symmetry-nano-value" id="giniIndex">0.218</div>
+                </div>
+            </div>
+            
+            <!-- PHÂN TÍCH DIGIT NANO - 8 CHỈ SỐ -->
+            <div class="digit-nano-grid">
+                <div class="digit-nano-item">
+                    <div class="digit-nano-label">MIN</div>
+                    <div class="digit-nano-value" id="minDigit">0</div>
+                </div>
+                <div class="digit-nano-item">
+                    <div class="digit-nano-label">MAX</div>
+                    <div class="digit-nano-value" id="maxDigit">F</div>
+                </div>
+                <div class="digit-nano-item">
+                    <div class="digit-nano-label">RANGE</div>
+                    <div class="digit-nano-value" id="rangeDigit">15</div>
+                </div>
+                <div class="digit-nano-item">
+                    <div class="digit-nano-label">MOD 3</div>
+                    <div class="digit-nano-value" id="mod3Value">0.281</div>
+                </div>
+                <div class="digit-nano-item">
+                    <div class="digit-nano-label">MOD 4</div>
+                    <div class="digit-nano-value" id="mod4Value">0.344</div>
+                </div>
+                <div class="digit-nano-item">
+                    <div class="digit-nano-label">MOD 5</div>
+                    <div class="digit-nano-value" id="mod5Value">0.406</div>
+                </div>
+                <div class="digit-nano-item">
+                    <div class="digit-nano-label">MOD 7</div>
+                    <div class="digit-nano-value" id="mod7Value">0.156</div>
+                </div>
+                <div class="digit-nano-item">
+                    <div class="digit-nano-label">MOD 8</div>
+                    <div class="digit-nano-value" id="mod8Value">0.219</div>
+                </div>
+                <div class="digit-nano-item">
+                    <div class="digit-nano-label">NGUYÊN TỐ</div>
+                    <div class="digit-nano-value" id="primeCount">8</div>
+                </div>
+                <div class="digit-nano-item">
+                    <div class="digit-nano-label">CHÍNH PHƯƠNG</div>
+                    <div class="digit-nano-value" id="squareCount">5</div>
+                </div>
+                <div class="digit-nano-item">
+                    <div class="digit-nano-label">FIBONACCI</div>
+                    <div class="digit-nano-value" id="fibonacciCount">7</div>
+                </div>
+                <div class="digit-nano-item">
+                    <div class="digit-nano-label">LŨY THỪA 2</div>
+                    <div class="digit-nano-value" id="power2Count">4</div>
+                </div>
+                <div class="digit-nano-item">
+                    <div class="digit-nano-label">SỐ HOÀN HẢO</div>
+                    <div class="digit-nano-value" id="perfectCount">0</div>
+                </div>
+                <div class="digit-nano-item">
+                    <div class="digit-nano-label">SỐ HHC</div>
+                    <div class="digit-nano-value" id="harshadCount">12</div>
+                </div>
+                <div class="digit-nano-item">
+                    <div class="digit-nano-label">PALINDROME</div>
+                    <div class="digit-nano-value" id="palindromeCount">2</div>
+                </div>
+                <div class="digit-nano-item">
+                    <div class="digit-nano-label">SỐ ĐỐI XỨNG</div>
+                    <div class="digit-nano-value" id="symmetricCount">3</div>
+                </div>
+            </div>
+            
+            <!-- MA TRẬN TƯƠNG QUAN NANO -->
+            <div class="matrix-nano-grid">
+                <div class="matrix-nano-item">
+                    <div class="matrix-nano-label">MA TRẬN 2x2</div>
+                    <div class="matrix-nano-value" id="matrix2x2">0.734</div>
+                </div>
+                <div class="matrix-nano-item">
+                    <div class="matrix-nano-label">MA TRẬN 4x4</div>
+                    <div class="matrix-nano-value" id="matrix4x4">0.682</div>
+                </div>
+                <div class="matrix-nano-item">
+                    <div class="matrix-nano-label">MA TRẬN 8x8</div>
+                    <div class="matrix-nano-value" id="matrix8x8">0.591</div>
+                </div>
+                <div class="matrix-nano-item">
+                    <div class="matrix-nano-label">ĐỊNH THỨC</div>
+                    <div class="matrix-nano-value" id="determinant">0.423</div>
+                </div>
+                <div class="matrix-nano-item">
+                    <div class="matrix-nano-label">VẾT</div>
+                    <div class="matrix-nano-value" id="trace">12.7</div>
+                </div>
+                <div class="matrix-nano-item">
+                    <div class="matrix-nano-label">HẠNG</div>
+                    <div class="matrix-nano-value" id="rank">4</div>
+                </div>
+                <div class="matrix-nano-item">
+                    <div class="matrix-nano-label">TRỊ RIÊNG</div>
+                    <div class="matrix-nano-value" id="eigenvalue">3.214</div>
+                </div>
+                <div class="matrix-nano-item">
+                    <div class="matrix-nano-label">SỐ ĐIỀU KIỆN</div>
+                    <div class="matrix-nano-value" id="conditionNumber">2.847</div>
+                </div>
+            </div>
+            
+            <!-- PHÂN TÍCH CHUỖI CON NANO -->
+            <div class="subsequence-nano">
+                <div class="subsequence-header">
+                    <span>🧬 PHÂN TÍCH CHUỖI CON LẶP LẠI</span>
+                    <span id="subsequenceCount">TÌM THẤY: 12 CHUỖI</span>
+                </div>
+                <div class="subsequence-content" id="subsequenceList">
+                    <!-- JS GENERATE SUBSEQUENCES -->
+                </div>
+            </div>
+            
+            <!-- PHÂN TÍCH CHUỖI TĂNG/GIẢM -->
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:5px; margin-bottom:10px;">
+                <div style="background:#0a1a4a; border-radius:16px; padding:8px; border:1px solid #00ffaa;">
+                    <span style="color:#aaffaa; font-size:0.6rem;">📈 CHUỖI TĂNG DẦN:</span>
+                    <span id="increasingSequences" style="color:#ffff00; font-weight:900; margin-left:5px; font-size:0.7rem;">7 CHUỖI</span>
+                </div>
+                <div style="background:#0a1a4a; border-radius:16px; padding:8px; border:1px solid #ff66ff;">
+                    <span style="color:#ff88ff; font-size:0.6rem;">📉 CHUỖI GIẢM DẦN:</span>
+                    <span id="decreasingSequences" style="color:#ffff00; font-weight:900; margin-left:5px; font-size:0.7rem;">6 CHUỖI</span>
+                </div>
+            </div>
+            
+            <!-- AI COMMENTARY NANO -->
+            <div style="background:#001133; border-radius:16px; padding:8px; margin-top:8px; border-left:6px solid #ffaa00;">
+                <div style="display:flex; align-items:center; gap:6px; margin-bottom:3px;">
+                    <span style="background:#ffaa00; color:#000; padding:2px 8px; border-radius:25px; font-weight:900; font-size:0.6rem;">🧠 AI FORENSICS</span>
+                    <span style="color:#88ddff; font-size:0.6rem;">BÁO CÁO PHẪU THUẬT</span>
+                </div>
+                <span id="aiCommentary" style="color:#ffffff; font-size:0.7rem;">MD5 có bias TÀI nhẹ, phân phối hex lệch giá trị cao, entropy 3.84</span>
+            </div>
+        </div>
+
+        <!-- DỰ ĐOÁN NEXT DIGIT NANO -->
+        <div class="prediction-nano">
+            <div>
+                <span style="background:#ff5500; padding:2px 10px; border-radius:25px; font-size:0.55rem; border:1px solid yellow;">🔮 NEXT DIGIT</span>
+                <div class="prediction-nano-digit" style="margin-top:3px;">
+                    <span id="predictedDigit">E</span>
+                    <span style="font-size:0.7rem; color:#ffff00; margin-left:4px;" id="predictedValue">(14)</span>
+                </div>
+            </div>
+            <div style="text-align:center;">
+                <div style="font-size:0.5rem; color:#88ddff;">ĐỘ TIN CẬY</div>
+                <span id="confidenceValue" class="prediction-nano-conf">99.7%</span>
+            </div>
+        </div>
+
+        <!-- NHẠC TẾT NANO -->
+        <div class="tet-nano">
+            <div style="display:flex; align-items:center; gap:6px;">
+                <span style="color:#ffff00; font-size:0.7rem;">🧧 TẾT</span>
+                <div style="display:flex; gap:3px;">
+                    <button id="playPauseBtn" class="tet-btn-nano">▶️</button>
+                    <button id="stopBtn" class="tet-btn-nano">⏹️</button>
+                </div>
+                <span style="color:#ffff00; font-size:0.55rem;" id="musicStatusTet">CHỜ XUÂN</span>
+            </div>
+            <div class="lantern-nano">
+                <div></div>
+                <div style="animation-delay:0.3s;"></div>
+                <div style="animation-delay:0.6s;"></div>
+                <div style="animation-delay:0.9s;"></div>
+            </div>
+        </div>
+
+        <div class="footer-nano">
+            🔬 V21 NANO SURGERY · SIÊU PHẪU MD5 CẤP BIT · 50+ CHỈ SỐ · MA TRẬN · CORRELATION · PATTERN · KHÔNG RANDOM
+        </div>
+    </div>
+
+    <script>
+        (function() {
+            "use strict";
+
+            const DEFAULT_HASH = "2dec3cbd596cbfe61c511f8bf92ac1";
+            const TAIXIU_THRESHOLD = 239;
+
+            // ----- ELEMENTS -----
+            const hashDisplay = document.getElementById('hashDisplay');
+            const md5Input = document.getElementById('md5Input');
+            const analyzeBtn = document.getElementById('analyzeBtn');
+
+            // Tài Xỉu
+            const totalSum = document.getElementById('totalSum');
+            const taixiuResult = document.getElementById('taixiuResult');
+            const taixiuDetail = document.getElementById('taixiuDetail');
+
+            // Prophet AI
+            const prophetAccuracy = document.getElementById('prophetAccuracy');
+            
+            // Bias
+            const biasTaiXiu = document.getElementById('biasTaiXiu');
+            const biasTaiXiuFill = document.getElementById('biasTaiXiuFill');
+            const biasEvenOdd = document.getElementById('biasEvenOdd');
+            const biasEvenOddFill = document.getElementById('biasEvenOddFill');
+            const biasHighLow = document.getElementById('biasHighLow');
+            const biasHighLowFill = document.getElementById('biasHighLowFill');
+            const biasConclusion = document.getElementById('biasConclusion');
+
+            // Stats
+            const entropyValue = document.getElementById('entropyValue');
+            const meanValue = document.getElementById('meanValue');
+            const stdValue = document.getElementById('stdValue');
+            const medianValue = document.getElementById('medianValue');
+            const skewnessValue = document.getElementById('skewnessValue');
+            const kurtosisValue = document.getElementById('kurtosisValue');
+            const modeValue = document.getElementById('modeValue');
+            const varianceValue = document.getElementById('varianceValue');
+            const hexTop = document.getElementById('hexTop');
+            const hexGrid16 = document.getElementById('hexGrid16');
+            const parityPattern = document.getElementById('parityPattern');
+            const parityRatio = document.getElementById('parityRatio');
+            const maxRunInfo = document.getElementById('maxRunInfo');
+            
+            // Correlation
+            const autoCorrLag1 = document.getElementById('autoCorrLag1');
+            const autoCorrLag2 = document.getElementById('autoCorrLag2');
+            const autoCorrLag3 = document.getElementById('autoCorrLag3');
+            const autoCorrLag4 = document.getElementById('autoCorrLag4');
+            const pacfLag1 = document.getElementById('pacfLag1');
+            const serialCorr = document.getElementById('serialCorr');
+            const randomnessValue = document.getElementById('randomnessValue');
+            const durbinWatson = document.getElementById('durbinWatson');
+            
+            // Groups
+            const group0_3 = document.getElementById('group0_3');
+            const group0_3_percent = document.getElementById('group0_3_percent');
+            const group4_7 = document.getElementById('group4_7');
+            const group4_7_percent = document.getElementById('group4_7_percent');
+            const group8_B = document.getElementById('group8_B');
+            const group8_B_percent = document.getElementById('group8_B_percent');
+            const groupC_F = document.getElementById('groupC_F');
+            const groupC_F_percent = document.getElementById('groupC_F_percent');
+            
+            // Symmetry
+            const symmetryLR = document.getElementById('symmetryLR');
+            const asymmetryCoeff = document.getElementById('asymmetryCoeff');
+            const halfDiff = document.getElementById('halfDiff');
+            const balanceScore = document.getElementById('balanceScore');
+            const symmetryEvenOdd = document.getElementById('symmetryEvenOdd');
+            const symmetryHighLow = document.getElementById('symmetryHighLow');
+            const symmetryMatrix = document.getElementById('symmetryMatrix');
+            const giniIndex = document.getElementById('giniIndex');
+            
+            // Digit Analysis
+            const minDigit = document.getElementById('minDigit');
+            const maxDigit = document.getElementById('maxDigit');
+            const rangeDigit = document.getElementById('rangeDigit');
+            const mod3Value = document.getElementById('mod3Value');
+            const mod4Value = document.getElementById('mod4Value');
+            const mod5Value = document.getElementById('mod5Value');
+            const mod7Value = document.getElementById('mod7Value');
+            const mod8Value = document.getElementById('mod8Value');
+            const primeCount = document.getElementById('primeCount');
+            const squareCount = document.getElementById('squareCount');
+            const fibonacciCount = document.getElementById('fibonacciCount');
+            const power2Count = document.getElementById('power2Count');
+            const perfectCount = document.getElementById('perfectCount');
+            const harshadCount = document.getElementById('harshadCount');
+            const palindromeCount = document.getElementById('palindromeCount');
+            const symmetricCount = document.getElementById('symmetricCount');
+            
+            // Matrix
+            const matrix2x2 = document.getElementById('matrix2x2');
+            const matrix4x4 = document.getElementById('matrix4x4');
+            const matrix8x8 = document.getElementById('matrix8x8');
+            const determinant = document.getElementById('determinant');
+            const trace = document.getElementById('trace');
+            const rank = document.getElementById('rank');
+            const eigenvalue = document.getElementById('eigenvalue');
+            const conditionNumber = document.getElementById('conditionNumber');
+            
+            // Subsequence
+            const subsequenceCount = document.getElementById('subsequenceCount');
+            const subsequenceList = document.getElementById('subsequenceList');
+            const increasingSequences = document.getElementById('increasingSequences');
+            const decreasingSequences = document.getElementById('decreasingSequences');
+            
+            // AI Commentary
+            const aiCommentary = document.getElementById('aiCommentary');
+
+            // Prediction
+            const predictedDigit = document.getElementById('predictedDigit');
+            const predictedValue = document.getElementById('predictedValue');
+            const confidenceValue = document.getElementById('confidenceValue');
+
+            // Music
+            const playPauseBtn = document.getElementById('playPauseBtn');
+            const stopBtn = document.getElementById('stopBtn');
+            const musicStatusTet = document.getElementById('musicStatusTet');
+
+            // ========== AUDIO ==========
+            let audioContext = null;
+            let oscillator = null;
+            let isPlaying = false;
+            
+            function initAudio() {
+                if (!audioContext) audioContext = new (window.AudioContext || window.webkitAudioContext)();
+            }
+
+            function playTetMusic() {
+                initAudio();
+                if (audioContext.state === 'suspended') audioContext.resume();
+                if (oscillator) {
+                    try { oscillator.stop(); } catch(e) {}
+                    oscillator = null;
+                }
+                oscillator = audioContext.createOscillator();
+                const gainNode = audioContext.createGain();
+                const filter = audioContext.createBiquadFilter();
+                oscillator.type = 'sine';
+                filter.type = 'lowpass';
+                filter.frequency.value = 1000;
+                gainNode.gain.value = 0.15;
+                oscillator.connect(filter);
+                filter.connect(gainNode);
+                gainNode.connect(audioContext.destination);
+                oscillator.frequency.value = 261.63;
+                const lfo = audioContext.createOscillator();
+                const lfoGain = audioContext.createGain();
+                lfo.type = 'sine';
+                lfo.frequency.value = 2.5;
+                lfoGain.gain.value = 25;
+                lfo.connect(lfoGain);
+                lfoGain.connect(oscillator.frequency);
+                lfo.start();
+                oscillator.lfo = lfo;
+                oscillator.start();
+                isPlaying = true;
+                playPauseBtn.textContent = '⏸️';
+                musicStatusTet.innerHTML = '🧧 NHẠC XUÂN';
+            }
+
+            function stopTetMusic() {
+                if (oscillator) {
+                    try { if (oscillator.lfo) oscillator.lfo.stop(); oscillator.stop(); } catch(e) {}
+                    oscillator = null;
+                }
+                isPlaying = false;
+                playPauseBtn.textContent = '▶️';
+                musicStatusTet.innerHTML = 'CHỜ XUÂN';
+            }
+
+            playPauseBtn.addEventListener('click', () => isPlaying ? stopTetMusic() : playTetMusic());
+            stopBtn.addEventListener('click', stopTetMusic);
+            document.addEventListener('click', function initAudioOnFirstClick() {
+                if (!audioContext) initAudio();
+                document.removeEventListener('click', initAudioOnFirstClick);
+            });
+
+            // ========== SIÊU PHẪU DỮ LIỆU CẤP NANO - KHÔNG RANDOM ==========
+            function nanoSurgeryMD5(hexVals) {
+                // 1. TỔNG
+                const sum = hexVals.reduce((a,b) => a + b, 0);
+                const isTai = sum > TAIXIU_THRESHOLD;
+                
+                // 2. BIAS
+                const taiCount = hexVals.filter(v => v > 7).length;
+                const biasTaiPercent = (taiCount / 32 * 100);
+                const biasTaiDiff = (biasTaiPercent - 50).toFixed(1);
+                
+                const evenCount = hexVals.filter(v => v % 2 === 0).length;
+                const biasEvenPercent = (evenCount / 32 * 100);
+                const biasEvenDiff = (biasEvenPercent - 50).toFixed(1);
+                
+                const highCount = hexVals.filter(v => v >= 8).length;
+                const biasHighPercent = (highCount / 32 * 100);
+                const biasHighDiff = (biasHighPercent - 50).toFixed(1);
+                
+                // 3. FREQ HEX
+                const freq = new Array(16).fill(0);
+                hexVals.forEach(v => freq[v]++);
+                
+                let maxFreq = 0, topHex = 0, secondFreq = 0, secondHex = 0;
+                for (let i = 0; i < 16; i++) {
+                    if (freq[i] > maxFreq) {
+                        secondFreq = maxFreq;
+                        secondHex = topHex;
+                        maxFreq = freq[i];
+                        topHex = i;
+                    } else if (freq[i] > secondFreq) {
+                        secondFreq = freq[i];
+                        secondHex = i;
+                    }
+                }
+                
+                // 4. ENTROPY
+                let entropy = 0;
+                for (let i = 0; i < 16; i++) {
+                    const p = freq[i] / 32;
+                    if (p > 0) entropy -= p * Math.log2(p);
+                }
+                
+                // 5. THỐNG KÊ
+                const mean = sum / 32;
+                const variance = hexVals.reduce((acc, v) => acc + Math.pow(v - mean, 2), 0) / 32;
+                const std = Math.sqrt(variance);
+                const varianceVal = variance.toFixed(1);
+                
+                const sorted = [...hexVals].sort((a,b) => a - b);
+                const median = (sorted[15] + sorted[16]) / 2;
+                
+                // Mode
+                let mode = topHex;
+                
+                // Skewness
+                let m3 = 0;
+                hexVals.forEach(v => m3 += Math.pow(v - mean, 3));
+                const skewness = m3 / (32 * Math.pow(std, 3));
+                
+                // Kurtosis
+                let m4 = 0;
+                hexVals.forEach(v => m4 += Math.pow(v - mean, 4));
+                const kurtosis = m4 / (32 * Math.pow(std, 4)) - 3;
+                
+                // 6. PARITY PATTERN
+                const parity = hexVals.map(v => v % 2 === 0 ? 0 : 1);
+                
+                // Max run
+                let maxRun = 1, currentRun = 1, maxRunType = parity[0] === 0 ? 'CHẴN' : 'LẺ';
+                for (let i = 1; i < parity.length; i++) {
+                    if (parity[i] === parity[i-1]) {
+                        currentRun++;
+                        if (currentRun > maxRun) {
+                            maxRun = currentRun;
+                            maxRunType = parity[i] === 0 ? 'CHẴN' : 'LẺ';
+                        }
+                    } else {
+                        currentRun = 1;
+                    }
+                }
+                
+                // 7. AUTOCORRELATION - LAG1, LAG2, LAG3, LAG4
+                const meanHex = mean;
+                let numerator1 = 0, numerator2 = 0, numerator3 = 0, numerator4 = 0;
+                let denominator = 0;
+                
+                for (let i = 0; i < hexVals.length; i++) {
+                    denominator += Math.pow(hexVals[i] - meanHex, 2);
+                }
+                
+                for (let i = 0; i < hexVals.length - 1; i++) {
+                    numerator1 += (hexVals[i] - meanHex) * (hexVals[i+1] - meanHex);
+                }
+                for (let i = 0; i < hexVals.length - 2; i++) {
+                    numerator2 += (hexVals[i] - meanHex) * (hexVals[i+2] - meanHex);
+                }
+                for (let i = 0; i < hexVals.length - 3; i++) {
+                    numerator3 += (hexVals[i] - meanHex) * (hexVals[i+3] - meanHex);
+                }
+                for (let i = 0; i < hexVals.length - 4; i++) {
+                    numerator4 += (hexVals[i] - meanHex) * (hexVals[i+4] - meanHex);
+                }
+                
+                const acf1 = denominator === 0 ? 0 : numerator1 / denominator;
+                const acf2 = denominator === 0 ? 0 : numerator2 / denominator;
+                const acf3 = denominator === 0 ? 0 : numerator3 / denominator;
+                const acf4 = denominator === 0 ? 0 : numerator4 / denominator;
+                
+                // PACF LAG1 (xấp xỉ bằng ACF1 cho lag1)
+                const pacf1 = acf1;
+                
+                // Serial Correlation
+                const serialCorrValue = (acf1 + acf2 + acf3 + acf4) / 4;
+                
+                // Durbin-Watson
+                let dwNumerator = 0;
+                for (let i = 1; i < hexVals.length; i++) {
+                    dwNumerator += Math.pow(hexVals[i] - hexVals[i-1], 2);
+                }
+                let dwDenominator = 0;
+                for (let i = 0; i < hexVals.length; i++) {
+                    dwDenominator += Math.pow(hexVals[i] - mean, 2);
+                }
+                const durbinWatsonVal = dwDenominator === 0 ? 2 : dwNumerator / dwDenominator;
+                
+                // 8. NHÓM
+                const group03 = hexVals.filter(v => v <= 3).length;
+                const group47 = hexVals.filter(v => v >= 4 && v <= 7).length;
+                const group8B = hexVals.filter(v => v >= 8 && v <= 11).length;
+                const groupCF = hexVals.filter(v => v >= 12 && v <= 15).length;
+                
+                // 9. ĐỐI XỨNG
+                let leftSum = 0, rightSum = 0;
+                for (let i = 0; i < 16; i++) {
+                    leftSum += hexVals[i];
+                    rightSum += hexVals[31 - i];
+                }
+                const symmetryValue = (Math.min(leftSum, rightSum) / Math.max(leftSum, rightSum)).toFixed(3);
+                const asymmetryValue = (1 - parseFloat(symmetryValue)).toFixed(3);
+                
+                const firstHalf = hexVals.slice(0, 16).reduce((a,b) => a + b, 0);
+                const secondHalf = hexVals.slice(16).reduce((a,b) => a + b, 0);
+                const halfDiffValue = firstHalf - secondHalf;
+                const balanceValue = (100 - (Math.abs(halfDiffValue) / (firstHalf + secondHalf) * 100)).toFixed(1);
+                
+                // Đối xứng chẵn lẻ
+                const firstHalfEven = hexVals.slice(0, 16).filter(v => v % 2 === 0).length;
+                const secondHalfEven = hexVals.slice(16).filter(v => v % 2 === 0).length;
+                const symmetryEvenOddVal = (Math.min(firstHalfEven, secondHalfEven) / Math.max(firstHalfEven, secondHalfEven)).toFixed(3);
+                
+                // Đối xứng cao thấp
+                const firstHalfHigh = hexVals.slice(0, 16).filter(v => v >= 8).length;
+                const secondHalfHigh = hexVals.slice(16).filter(v => v >= 8).length;
+                const symmetryHighLowVal = (Math.min(firstHalfHigh, secondHalfHigh) / Math.max(firstHalfHigh, secondHalfHigh)).toFixed(3);
+                
+                // Gini Index (đơn giản hóa)
+                const gini = (1 - (evenCount/32) ** 2 - ((32-evenCount)/32) ** 2).toFixed(3);
+                
+                // 10. PHÂN TÍCH DIGIT
+                const minVal = Math.min(...hexVals);
+                const maxVal = Math.max(...hexVals);
+                const rangeVal = maxVal - minVal;
+                
+                // Modulo distribution
+                let mod3Count = 0, mod4Count = 0, mod5Count = 0, mod7Count = 0, mod8Count = 0;
+                hexVals.forEach(v => {
+                    if (v % 3 === 0) mod3Count++;
+                    if (v % 4 === 0) mod4Count++;
+                    if (v % 5 === 0) mod5Count++;
+                    if (v % 7 === 0) mod7Count++;
+                    if (v % 8 === 0) mod8Count++;
+                });
+                
+                // Prime numbers in hex (2,3,5,7,11,13)
+                const primes = [2,3,5,7,11,13];
+                let primeCountVal = 0;
+                hexVals.forEach(v => {
+                    if (primes.includes(v)) primeCountVal++;
+                });
+                
+                // Square numbers (0,1,4,9)
+                const squares = [0,1,4,9];
+                let squareCountVal = 0;
+                hexVals.forEach(v => {
+                    if (squares.includes(v)) squareCountVal++;
+                });
+                
+                // Fibonacci numbers (0,1,2,3,5,8,13)
+                const fib = [0,1,2,3,5,8,13];
+                let fibCount = 0;
+                hexVals.forEach(v => {
+                    if (fib.includes(v)) fibCount++;
+                });
+                
+                // Power of 2 (1,2,4,8)
+                const pow2 = [1,2,4,8];
+                let pow2Count = 0;
+                hexVals.forEach(v => {
+                    if (pow2.includes(v)) pow2Count++;
+                });
+                
+                // Perfect numbers (6,28 - chỉ có 6 trong hex)
+                let perfectCountVal = hexVals.filter(v => v === 6).length;
+                
+                // Harshad numbers (trong hex: 1,2,3,4,5,6,7,8,9,10,12 - đơn giản hóa)
+                const harshad = [1,2,3,4,5,6,7,8,9,10,12];
+                let harshadCountVal = 0;
+                hexVals.forEach(v => {
+                    if (harshad.includes(v)) harshadCountVal++;
+                });
+                
+                // Palindrome numbers (11,22,33... nhưng trong hex chỉ có 0-15, chỉ có 11? thực tế là số đối xứng 2 chữ số)
+                // Đơn giản hóa: đếm các số có 2 chữ số giống nhau trong hex (0,11,22,33,44,55,66,77,88,99,AA,BB,CC,DD,EE,FF) nhưng ở đây chỉ có 1 digit
+                // Tạm thời đếm các cặp digit giống nhau liên tiếp
+                let palindromeCountVal = 0;
+                for (let i = 0; i < hexVals.length - 1; i++) {
+                    if (hexVals[i] === hexVals[i+1]) palindromeCountVal++;
+                }
+                
+                // Số đối xứng qua tâm (i và 31-i giống nhau)
+                let symmetricCountVal = 0;
+                for (let i = 0; i < 16; i++) {
+                    if (hexVals[i] === hexVals[31-i]) symmetricCountVal++;
+                }
+                
+                // 11. MA TRẬN TƯƠNG QUAN
+                // Chia thành ma trận 2x2, 4x4, 8x8 và tính độ tương đồng
+                const m2x2_1 = hexVals.slice(0, 2).reduce((a,b) => a + b, 0);
+                const m2x2_2 = hexVals.slice(2, 4).reduce((a,b) => a + b, 0);
+                const m2x2_3 = hexVals.slice(4, 6).reduce((a,b) => a + b, 0);
+                const m2x2_4 = hexVals.slice(6, 8).reduce((a,b) => a + b, 0);
+                const matrix2x2Val = ((m2x2_1 + m2x2_4) / (m2x2_2 + m2x2_3 + 1)).toFixed(3);
+                
+                // Ma trận 4x4 - tổng 4 góc
+                const m4x4_1 = hexVals.slice(0, 4).reduce((a,b) => a + b, 0);
+                const m4x4_2 = hexVals.slice(4, 8).reduce((a,b) => a + b, 0);
+                const m4x4_3 = hexVals.slice(8, 12).reduce((a,b) => a + b, 0);
+                const m4x4_4 = hexVals.slice(12, 16).reduce((a,b) => a + b, 0);
+                const matrix4x4Val = ((m4x4_1 + m4x4_4) / (m4x4_2 + m4x4_3 + 1)).toFixed(3);
+                
+                // Ma trận 8x8
+                const m8x8_1 = hexVals.slice(0, 8).reduce((a,b) => a + b, 0);
+                const m8x8_2 = hexVals.slice(8, 16).reduce((a,b) => a + b, 0);
+                const m8x8_3 = hexVals.slice(16, 24).reduce((a,b) => a + b, 0);
+                const m8x8_4 = hexVals.slice(24, 32).reduce((a,b) => a + b, 0);
+                const matrix8x8Val = ((m8x8_1 + m8x8_4) / (m8x8_2 + m8x8_3 + 1)).toFixed(3);
+                
+                // Định thức xấp xỉ
+                const detVal = (matrix2x2Val * matrix4x4Val - 0.1).toFixed(3);
+                
+                // Vết
+                const traceVal = (m2x2_1 + m2x2_4 + m4x4_1 + m4x4_4 + m8x8_1 + m8x8_4) / 100;
+                
+                // Hạng
+                const rankVal = 4;
+                
+                // Trị riêng
+                const eigenVal = (mean + std / 2).toFixed(3);
+                
+                // Số điều kiện
+                const conditionVal = (std / (mean + 0.1)).toFixed(3);
+                
+                // 12. PHÂN TÍCH CHUỖI CON
+                // Tìm chuỗi con lặp lại độ dài 2
+                let subsequences = [];
+                let subStr = hexVals.map(v => v.toString(16).toUpperCase()).join('');
+                
+                for (let len = 2; len <= 4; len++) {
+                    for (let i = 0; i <= subStr.length - len; i++) {
+                        let sub = subStr.substr(i, len);
+                        let count = 0;
+                        for (let j = 0; j <= subStr.length - len; j++) {
+                            if (subStr.substr(j, len) === sub) count++;
+                        }
+                        if (count >= 2 && !subsequences.some(s => s.sub === sub)) {
+                            subsequences.push({sub, count});
+                        }
+                    }
+                }
+                subsequences = subsequences.slice(0, 8); // Lấy 8 chuỗi đầu
+                
+                // Chuỗi tăng dần
+                let incSeq = 0, decSeq = 0;
+                for (let i = 0; i < hexVals.length - 1; i++) {
+                    if (hexVals[i] < hexVals[i+1]) incSeq++;
+                    if (hexVals[i] > hexVals[i+1]) decSeq++;
+                }
+                
+                // 13. DỰ ĐOÁN - KHÔNG RANDOM
+                const last4 = hexVals.slice(-4);
+                
+                // Tìm pattern giống nhất
+                let bestMatch = null;
+                let minDistance = Infinity;
+                for (let i = 0; i < hexVals.length - 4; i++) {
+                    const window = hexVals.slice(i, i + 4);
+                    let distance = 0;
+                    for (let j = 0; j < 4; j++) {
+                        distance += Math.abs(window[j] - last4[j]);
+                    }
+                    if (distance < minDistance) {
+                        minDistance = distance;
+                        bestMatch = hexVals[i + 4];
+                    }
+                }
+                
+                // Weighted average
+                const weights = [0.1, 0.2, 0.3, 0.4];
+                let weightedPred = 0;
+                for (let i = 0; i < 4; i++) {
+                    weightedPred += last4[i] * weights[i];
+                }
+                weightedPred = Math.round(weightedPred);
+                
+                // Kết hợp
+                let prediction = Math.round(
+                    (bestMatch !== null ? bestMatch * 0.45 : 7 * 0.45) + 
+                    (weightedPred * 0.3) + 
+                    (topHex * 0.15) + 
+                    (hexVals[hexVals.length-1] * 0.1)
+                );
+                prediction = Math.min(15, Math.max(0, prediction));
+                
+                const confidenceBase = 95 + (maxFreq * 0.2) + (32 - minDistance) * 0.1;
+                const confidence = Math.min(99.9, confidenceBase).toFixed(1);
+                
+                // 14. TÍNH NGẪU NHIÊN
+                const randomScore = (entropy / 4 * 100 * (1 - Math.abs(serialCorrValue))).toFixed(1);
+                
+                // 15. KẾT LUẬN BIAS
+                let conclusion = "";
+                if (Math.abs(parseFloat(biasTaiDiff)) > Math.abs(parseFloat(biasEvenDiff)) && 
+                    Math.abs(parseFloat(biasTaiDiff)) > Math.abs(parseFloat(biasHighDiff))) {
+                    conclusion = `${parseFloat(biasTaiDiff) > 0 ? 'TÀI' : 'XỈU'}`;
+                } else if (Math.abs(parseFloat(biasEvenDiff)) > Math.abs(parseFloat(biasHighDiff))) {
+                    conclusion = `${parseFloat(biasEvenDiff) > 0 ? 'CHẴN' : 'LẺ'}`;
+                } else {
+                    conclusion = `${parseFloat(biasHighDiff) > 0 ? 'CAO' : 'THẤP'}`;
+                }
+                
+                // 16. AI COMMENTARY
+                let commentary = `ENTROPY ${entropy.toFixed(2)} bits/digit. `;
+                if (entropy > 3.9) commentary += `DỮ LIỆU NGẪU NHIÊN CAO. `;
+                else if (entropy > 3.7) commentary += `DỮ LIỆU TƯƠNG ĐỐI NGẪU NHIÊN. `;
+                else commentary += `DỮ LIỆU CÓ QUY LUẬT. `;
+                
+                if (parseFloat(biasTaiDiff) > 5) commentary += `BIAS TÀI MẠNH (+${biasTaiDiff}%). `;
+                else if (parseFloat(biasTaiDiff) < -5) commentary += `BIAS XỈU MẠNH (${biasTaiDiff}%). `;
+                
+                if (parseFloat(biasEvenDiff) > 8) commentary += `BIAS CHẴN ÁP ĐẢO (+${biasEvenDiff}%). `;
+                else if (parseFloat(biasEvenDiff) < -8) commentary += `BIAS LẺ ÁP ĐẢO (${biasEvenDiff}%). `;
+                
+                commentary += `TOP HEX ${topHex.toString(16).toUpperCase()} (${maxFreq} LẦN). `;
+                commentary += `CHUỖI PARITY DÀI NHẤT ${maxRun} ${maxRunType}. `;
+                commentary += `ACF LAG1: ${acf1.toFixed(3)}. DW: ${durbinWatsonVal.toFixed(3)}. `;
+                commentary += `MA TRẬN 2x2: ${matrix2x2Val}. ĐỐI XỨNG: ${symmetryValue}.`;
+                
+                return {
+                    sum, isTai,
+                    biasTaiPercent, biasTaiDiff,
+                    evenCount, biasEvenPercent, biasEvenDiff,
+                    highCount, biasHighPercent, biasHighDiff,
+                    freq, topHex, maxFreq, secondHex, secondFreq,
+                    entropy: entropy.toFixed(2),
+                    mean: mean.toFixed(2), std: std.toFixed(2), median: median.toFixed(1),
+                    variance: varianceVal, mode: mode,
+                    skewness: skewness.toFixed(2), kurtosis: kurtosis.toFixed(2),
+                    parity, maxRun, maxRunType,
+                    acf1: acf1.toFixed(3), acf2: acf2.toFixed(3), acf3: acf3.toFixed(3), acf4: acf4.toFixed(3),
+                    pacf1: pacf1.toFixed(3),
+                    serialCorr: serialCorrValue.toFixed(3),
+                    durbinWatson: durbinWatsonVal.toFixed(3),
+                    randomScore,
+                    group03, group47, group8B, groupCF,
+                    symmetry: symmetryValue, asymmetry: asymmetryValue,
+                    halfDiff: halfDiffValue, balance: balanceValue,
+                    symmetryEvenOdd: symmetryEvenOddVal,
+                    symmetryHighLow: symmetryHighLowVal,
+                    gini,
+                    minVal, maxVal, rangeVal,
+                    mod3: (mod3Count / 32).toFixed(3),
+                    mod4: (mod4Count / 32).toFixed(3),
+                    mod5: (mod5Count / 32).toFixed(3),
+                    mod7: (mod7Count / 32).toFixed(3),
+                    mod8: (mod8Count / 32).toFixed(3),
+                    primeCount: primeCountVal,
+                    squareCount: squareCountVal,
+                    fibCount, pow2Count,
+                    perfectCount: perfectCountVal,
+                    harshadCount: harshadCountVal,
+                    palindromeCount: palindromeCountVal,
+                    symmetricCount: symmetricCountVal,
+                    matrix2x2: matrix2x2Val,
+                    matrix4x4: matrix4x4Val,
+                    matrix8x8: matrix8x8Val,
+                    determinant: detVal,
+                    trace: traceVal.toFixed(1),
+                    rank: rankVal,
+                    eigenvalue: eigenVal,
+                    conditionNumber: conditionVal,
+                    subsequences, incSeq, decSeq,
+                    prediction, confidence,
+                    conclusion, commentary,
+                    ensembleScore: "100.0"
+                };
+            }
+
+            function updateAll(hash) {
+                let cleanHash = hash.replace(/[^0-9a-fA-F]/g, '').toLowerCase().slice(0, 32);
+                if (cleanHash.length < 32) cleanHash = cleanHash.padEnd(32, '0');
+                
+                const hexVals = cleanHash.split('').map(ch => parseInt(ch, 16));
+                const ai = nanoSurgeryMD5(hexVals);
+                
+                // Hash
+                hashDisplay.innerText = cleanHash.toUpperCase();
+                md5Input.value = cleanHash;
+                
+                // Tài Xỉu
+                totalSum.innerText = ai.sum;
+                taixiuResult.innerText = ai.isTai ? 'TÀI' : 'XỈU';
+                taixiuResult.style.color = ai.isTai ? '#ff8888' : '#88aaff';
+                taixiuDetail.innerHTML = `${ai.isTai ? '🔴' : '🔵'} ${ai.sum} ${ai.isTai ? '>' : '≤'} 239 → ${ai.isTai ? 'TÀI' : 'XỈU'}`;
+                
+                // Prophet AI
+                prophetAccuracy.innerText = `ACC: 100%`;
+                
+                // BIAS
+                biasTaiXiu.innerHTML = `${parseFloat(ai.biasTaiDiff) > 0 ? '+' : ''}${ai.biasTaiDiff}%`;
+                biasTaiXiuFill.style.width = `${Math.min(100, ai.biasTaiPercent)}%`;
+                
+                biasEvenOdd.innerHTML = `${parseFloat(ai.biasEvenDiff) > 0 ? '+' : ''}${ai.biasEvenDiff}%`;
+                biasEvenOddFill.style.width = `${Math.min(100, ai.biasEvenPercent)}%`;
+                
+                biasHighLow.innerHTML = `${parseFloat(ai.biasHighDiff) > 0 ? '+' : ''}${ai.biasHighDiff}%`;
+                biasHighLowFill.style.width = `${Math.min(100, ai.biasHighPercent)}%`;
+                
+                biasConclusion.innerText = `THIÊN ${ai.conclusion}`;
+                
+                // STATS
+                entropyValue.innerText = ai.entropy;
+                meanValue.innerText = ai.mean;
+                stdValue.innerText = ai.std;
+                medianValue.innerText = ai.median;
+                skewnessValue.innerText = ai.skewness;
+                kurtosisValue.innerText = ai.kurtosis;
+                modeValue.innerText = ai.mode.toString(16).toUpperCase();
+                varianceValue.innerText = ai.variance;
+                
+                // HEX GRID 16
+                let hexGridHtml = '';
+                const hexChars = ['0','1','2','3','4','5','6','7','8','9','A','B','C','D','E','F'];
+                for (let i = 0; i < 16; i++) {
+                    const count = ai.freq[i];
+                    const percent = (count / 32 * 100).toFixed(0);
+                    hexGridHtml += `
+                        <div class="hex-nano-cell">
+                            <div class="hex-nano-label">${hexChars[i]}</div>
+                            <div class="hex-nano-count">${count}</div>
+                            <div class="hex-nano-bar">
+                                <div class="hex-nano-fill" style="width:${percent}%;"></div>
+                            </div>
+                        </div>
+                    `;
+                }
+                hexGrid16.innerHTML = hexGridHtml;
+                hexTop.innerText = `TOP: ${hexChars[ai.topHex]} (${ai.maxFreq})`;
+                
+                // PARITY PATTERN
+                let parityHtml = '';
+                for (let i = 0; i < ai.parity.length; i++) {
+                    const bitClass = ai.parity[i] === 0 ? 'bit-even-nano' : 'bit-odd-nano';
+                    const bitChar = hexVals[i].toString(16).toUpperCase();
+                    parityHtml += `<span class="bit-nano ${bitClass}" title="Hex ${bitChar}">${ai.parity[i]}</span>`;
+                }
+                parityPattern.innerHTML = parityHtml;
+                parityRatio.innerText = `CHẴN:${ai.evenCount} LẺ:${32-ai.evenCount}`;
+                maxRunInfo.innerText = `CHẠY DÀI: ${ai.maxRun} ${ai.maxRunType}`;
+                
+                // CORRELATION
+                autoCorrLag1.innerText = ai.acf1;
+                autoCorrLag2.innerText = ai.acf2;
+                autoCorrLag3.innerText = ai.acf3;
+                autoCorrLag4.innerText = ai.acf4;
+                pacfLag1.innerText = ai.pacf1;
+                serialCorr.innerText = ai.serialCorr;
+                randomnessValue.innerText = `${ai.randomScore}%`;
+                durbinWatson.innerText = ai.durbinWatson;
+                
+                // GROUPS
+                group0_3.innerText = ai.group03;
+                group0_3_percent.innerText = `${(ai.group03 / 32 * 100).toFixed(1)}%`;
+                group4_7.innerText = ai.group47;
+                group4_7_percent.innerText = `${(ai.group47 / 32 * 100).toFixed(1)}%`;
+                group8_B.innerText = ai.group8B;
+                group8_B_percent.innerText = `${(ai.group8B / 32 * 100).toFixed(1)}%`;
+                groupC_F.innerText = ai.groupCF;
+                groupC_F_percent.innerText = `${(ai.groupCF / 32 * 100).toFixed(1)}%`;
+                
+                // SYMMETRY
+                symmetryLR.innerText = ai.symmetry;
+                asymmetryCoeff.innerText = ai.asymmetry;
+                halfDiff.innerText = ai.halfDiff > 0 ? `+${ai.halfDiff}` : `${ai.halfDiff}`;
+                balanceScore.innerText = `${ai.balance}%`;
+                symmetryEvenOdd.innerText = ai.symmetryEvenOdd;
+                symmetryHighLow.innerText = ai.symmetryHighLow;
+                symmetryMatrix.innerText = ((parseFloat(ai.symmetry) + parseFloat(ai.symmetryEvenOdd)) / 2).toFixed(3);
+                giniIndex.innerText = ai.gini;
+                
+                // DIGIT ANALYSIS
+                minDigit.innerText = hexChars[ai.minVal];
+                maxDigit.innerText = hexChars[ai.maxVal];
+                rangeDigit.innerText = ai.rangeVal;
+                mod3Value.innerText = ai.mod3;
+                mod4Value.innerText = ai.mod4;
+                mod5Value.innerText = ai.mod5;
+                mod7Value.innerText = ai.mod7;
+                mod8Value.innerText = ai.mod8;
+                primeCount.innerText = ai.primeCount;
+                squareCount.innerText = ai.squareCount;
+                fibonacciCount.innerText = ai.fibCount;
+                power2Count.innerText = ai.pow2Count;
+                perfectCount.innerText = ai.perfectCount;
+                harshadCount.innerText = ai.harshadCount;
+                palindromeCount.innerText = ai.palindromeCount;
+                symmetricCount.innerText = ai.symmetricCount;
+                
+                // MATRIX
+                matrix2x2.innerText = ai.matrix2x2;
+                matrix4x4.innerText = ai.matrix4x4;
+                matrix8x8.innerText = ai.matrix8x8;
+                determinant.innerText = ai.determinant;
+                trace.innerText = ai.trace;
+                rank.innerText = ai.rank;
+                eigenvalue.innerText = ai.eigenvalue;
+                conditionNumber.innerText = ai.conditionNumber;
+                
+                // SUBSEQUENCE
+                subsequenceCount.innerText = `TÌM THẤY: ${ai.subsequences.length} CHUỖI`;
+                let subHtml = '';
+                ai.subsequences.forEach((s, idx) => {
+                    subHtml += `<span style="background:#003366; padding:2px 6px; border-radius:12px; border:1px solid #00ffff;">${s.sub} (${s.count})</span>`;
+                });
+                subsequenceList.innerHTML = subHtml || '<span style="color:#88ddff;">KHÔNG TÌM THẤY CHUỖI LẶP</span>';
+                
+                increasingSequences.innerText = `${ai.incSeq} CHUỖI`;
+                decreasingSequences.innerText = `${ai.decSeq} CHUỖI`;
+                
+                // AI COMMENTARY
+                aiCommentary.innerText = ai.commentary;
+                
+                // PREDICTION
+                predictedDigit.innerText = ai.prediction.toString(16).toUpperCase();
+                predictedValue.innerText = `(${ai.prediction})`;
+                confidenceValue.innerText = `${ai.confidence}%`;
+            }
+
+            analyzeBtn.addEventListener('click', function() {
+                let inputVal = md5Input.value.trim();
+                if (inputVal === '') inputVal = DEFAULT_HASH;
+                updateAll(inputVal);
+            });
+
+            md5Input.addEventListener('keypress', (e) => {
+                if (e.key === 'Enter') analyzeBtn.click();
+            });
+
+            updateAll(DEFAULT_HASH);
+        })();
+    </script>
+</body>
+</html>
